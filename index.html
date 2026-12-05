@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farduus Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>FARDUUS <span>SHOP</span></h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to Farduus Shopping</h1>
+        <p>Everything You Need, All in One Place!</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <section id="categories">
+        <h2>Our Categories</h2>
+
+        <div class="categories">
+            <div class="category">👗<p>Fashion</p></div>
+            <div class="category">📱<p>Electronics</p></div>
+            <div class="category">💄<p>Cosmetics</p></div>
+            <div class="category">👟<p>Shoes</p></div>
+            <div class="category">👜<p>Bags</p></div>
+            <div class="category">⌚<p>Accessories</p></div>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+
+        <div class="products">
+
+            <div class="product">
+                <div class="product-image">👗</div>
+                <h3>Beautiful Dress</h3>
+                <p>$25</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <div class="product-image">📱</div>
+                <h3>Smart Phone</h3>
+                <p>$150</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <div class="product-image">💄</div>
+                <h3>Makeup Kit</h3>
+                <p>$20</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <div class="product-image">👟</div>
+                <h3>Sport Shoes</h3>
+                <p>$35</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h3>FARDUUS ONLINE SHOPPING</h3>
+        <p>Thank you for visiting our store!</p>
+        <p>© 2026 Farduus Shopping</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
